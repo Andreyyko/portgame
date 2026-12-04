@@ -17,8 +17,9 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
-  cacheComponents: true,
-  partialPrefetching: true,
+  // Cache Components / partial prefetch are not stable on Cloudflare Workers yet
+  // (Error 1101 / Worker threw exception). Re-enable when OpenNext supports them.
+  cacheComponents: false,
   turbopack: {
     rules: {
       "*.css": {
