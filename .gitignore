@@ -17,6 +17,11 @@
 # next.js
 /.next/
 /out/
+.open-next
+
+# cloudflare
+.dev.vars
+.wrangler
 
 # production
 /build
